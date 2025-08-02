@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Página Personal</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom, #e0f0ff, #a0c8f0);
+      font-family: 'Verdana', sans-serif;
+      color: #003366;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 2em;
+      letter-spacing: 2px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .contenido {
+      padding: 40px;
+      text-align: center;
+      animation: fadeIn 2s ease-in;
+    }
+
+    .contenido img {
+      max-width: 80%;
+      border: 4px solid #003366;
+      margin: 20px 0;
+    }
+
+    .contenido p {
+      font-size: 1.2em;
+      line-height: 1.6em;
+    }
+
+    .video-box {
+      margin: 40px auto;
+      max-width: 640px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      border: 5px solid #003366;
+    }
+
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      font-size: 0.9em;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    Bienvenido a Mi Página Web
+  </header>
+
+  <div class="contenido">
+    <p>Hola, soy Brayan y esta es mi página personal. Me gustan la música, los videos y el diseño de los años 2000. ¡Explora y disfruta!</p>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Placeholder_view_vector.svg" alt="Imagen de ejemplo">
+
+    <div class="video-box">
+      <video controls width="100%">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Tu navegador no soporta el video.
+      </video>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Brayan Cely - Todos los derechos reservados
+  </footer>
+</body>
+</html>
